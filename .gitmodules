@@ -1,0 +1,3 @@
+[submodule "web"]
+	path = host/web
+	url = https://github.com/yuchamichami/flick-kana.git
